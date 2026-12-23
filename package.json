@@ -56,13 +56,12 @@
     "@vscode/vsce": "^4.1.1",
     "color-swatches": "github:andornaut/color-swatches-action#v1.0.3",
     "husky": "^9.1.7",
-    "lint-staged": "^17.7.0",
-    "markdownlint-cli2": "0.24.2",
-    "prettier": "^3.10.2"
+    "lint-staged": "^17.7.1",
+    "markdownlint-cli2": "0.25.0",
+    "prettier": "^3.10.3"
   },
   "overrides": {
-    "markdownlint-cli2@0.24.2": {
-      "markdownlint": "0.42.1",
+    "markdownlint-cli2@0.25.0": {
       "katex": "0.19.1"
     },
     "minimatch@>=7.0.0 <11.0.1": "11.0.12"

@@ -100,10 +100,9 @@ fixes and preserves ordinary partial-staging behavior.
 
 No test suite is declared.
 
-WORKAROUND: Markdownlint CLI 0.24.0 overrides pin patched dependencies for
-[GHSA-gg6h-894w-4m9c](https://github.com/advisories/GHSA-gg6h-894w-4m9c) and
+WORKAROUND: The Markdownlint CLI 0.25.0 override pins patched KaTeX for
 [GHSA-238p-pmpm-9mq7](https://github.com/advisories/GHSA-238p-pmpm-9mq7).
-Remove the overrides when upstream dependencies include these fixes.
+Remove it when upstream dependencies include this fix.
 
 WORKAROUND: The minimatch 11.0.6 override fixes
 [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249).
